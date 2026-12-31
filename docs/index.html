@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="このサイトは2026年12月31日をもって公開を終了しました。" />
+    <link rel="icon" href="data:," />
+    <title>公開終了のお知らせ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #000;
+        --ink: #fff;
+        --muted: #8a8a8a;
+      }
+
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+
+      main {
+        min-height: 100svh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding:
+          clamp(24px, 6vh, 64px)
+          clamp(20px, 5vw, 72px)
+          calc(clamp(24px, 6vh, 64px) + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+
+      h1 {
+        margin: 0;
+        font-size: min(9.4vw, 12rem);
+        font-weight: 900;
+        line-height: 1.12;
+        letter-spacing: -0.02em;
+        white-space: nowrap;
+        animation: rise 800ms cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+
+      p {
+        margin: clamp(36px, 6vh, 64px) 0 0;
+        font-size: clamp(0.85rem, 2.6vw, 1.05rem);
+        font-weight: 400;
+        line-height: 2;
+        letter-spacing: 0.14em;
+        color: var(--muted);
+        animation: rise 800ms cubic-bezier(0.22, 1, 0.36, 1) 140ms both;
+      }
+      p .phrase { display: inline-block; }
+      p .date {
+        color: var(--ink);
+        font-weight: 500;
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+
+      @keyframes rise {
+        from { opacity: 0; transform: translateY(0.35em); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        h1, p { animation: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>公開を終了しました</h1>
+      <p><span class="phrase">このサイトは</span><span class="phrase"><span class="date">2026年12月31日</span>をもって</span><span class="phrase">公開を終了しました。</span></p>
+    </main>
+  </body>
+</html>
